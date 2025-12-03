@@ -1,0 +1,20 @@
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+matplotlib==3.8.4
+seaborn==0.13.2
+tqdm==4.66.4
+
+# NLP + Transformers
+transformers==4.41.2
+tokenizers==0.19.1
+datasets==2.19.0
+huggingface-hub==0.23.4
+
+# Deep Learning
+torch==2.2.2
+accelerate==0.30.0
+
+# Notebook Support
+ipykernel
+jupyter

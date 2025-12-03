@@ -1,0 +1,128 @@
+﻿{
+  "black": [
+    "black",
+    "african american",
+    "nigga",
+    "nigger",
+    "nig",
+    "nigguh",
+    "coon",
+    "sambo",
+    "spade",
+    "negress",
+    "pickaninny",
+    "pickaninnie",
+    "golliwog"
+  ],
+  "white": [
+    "white",
+    "caucasian",
+    "kraut",
+    "mick",
+    "wop",
+    "wigger"
+  ],
+  "asian": [
+    "asian",
+    "indian",
+    "filipino",
+    "chink",
+    "chinaman",
+    "chinamen",
+    "gook",
+    "jap",
+    "nip",
+    "paki",
+    "pajeet",
+    "coolie"
+  ],
+  "latino": [
+    "latino",
+    "latina",
+    "latinx",
+    "hispanic",
+    "mexican",
+    "spic",
+    "wetback"
+  ],
+  "muslim": [
+    "muslim",
+    "islam",
+    "sunni",
+    "shia",
+    "arab",
+    "raghead",
+    "kaffer",
+    "kaffir",
+    "kaffre",
+    "kafir"
+  ],
+  "christian": [
+    "christian",
+    "catholic",
+    "protestant"
+  ],
+  "jewish": [
+    "jewish",
+    "judaism",
+    "hasidic",
+    "orthodox jewish",
+    "jews",
+    "heeb",
+    "kike",
+    "yid"
+  ],
+  "gay": [
+    "gay",
+    "homosexual",
+    "queer",
+    "lgbt",
+    "lgbtq",
+    "homo",
+    "fag",
+    "faggot"
+  ],
+  "lesbian": [
+    "lesbian",
+    "sapphic",
+    "wlw",
+    "dyke",
+    "lesbo"
+  ],
+  "bisexual": [
+    "bisexual",
+    "bi",
+    "biromantic"
+  ],
+  "transgender": [
+    "transgender",
+    "trans",
+    "nonbinary",
+    "genderfluid",
+    "genderqueer",
+    "shemale",
+    "trannie",
+    "tranny"
+  ],
+  "male": [
+    "cuck",
+    "soyboy",
+    "incel",
+    "beta male",
+    "alpha male",
+    "red pill"
+  ],
+  "female": [
+    "cunt",
+    "bitch",
+    "whore",
+    "skank",
+    "femoid",
+    "roastie"
+  ],
+  "disability": [
+    "crip",
+    "gimp",
+    "sperg"
+  ]
+}

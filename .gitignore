@@ -1,0 +1,27 @@
+# Ignore datasets
+*.csv
+*.xlsx
+*.parquet
+*.jsonl
+
+# Ignore large model artifacts
+*.pt
+*.pth
+*.bin
+
+# Ignore Jupyter auto-checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local environment files
+.env
+*.log
+
+# Ignore temporary or zipped files
+*.zip
+*.tar
+*.gz
+*.tmp
